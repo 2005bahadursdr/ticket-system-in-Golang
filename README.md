@@ -37,8 +37,7 @@ go run main.go
 
 ## Deployment URL
 
-*(Fill in your deployment URL here after deploying to a platform like Render or Fly.io)*
-Deployment URL: `https://...`
+Deployment URL: `https://ticket-system-in-golang.onrender.com`
 
 ## Assumptions & Design Decisions
 1. **Database**: Used `modernc.org/sqlite`, a pure Go SQLite driver, to avoid CGO dependencies. This makes the Dockerfile simpler and supports cross-platform compilation effortlessly.
